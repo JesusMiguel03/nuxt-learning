@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1758231880530,
+      "tag": "0000_damp_strong_guy",
+      "breakpoints": true
+    }
+  ]
+}
